@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ✨ Features
 🌱 1. Farm Advisory (AI)
 
@@ -134,3 +135,7 @@ npm run dev
 
 Your app will be available at:
 ➡️ http://localhost:5173/
+=======
+# geospatial-satellite
+Conventional precision agriculture suffers from fragmented geospatial data, limiting scalable decision-making and farmer accessibility. GeoGemma is a spatial foundation model using a VLM-based GeoAI system that converts satellite and EO data into actionable insights, automating GIS workflows via natural language with 74% time reduction.
+>>>>>>> 3ae0a58a9044aefad59d2e3c0594b528817889bc

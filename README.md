@@ -121,17 +121,6 @@ VITE_WEB3FORMS_API_KEY=
 VITE_GOOGLE_CLIENT_ID=
 VITE_GOOGLE_CLIENT_SECRET=
 
-🚀 Getting Started
-1. Clone the repository
-git clone https://github.com/neevlila/krishi-miitra.git
-cd krishi-miitra
-
-2. Install dependencies
-npm install
-
-3. Run locally
-npm run dev
-
 
 Your app will be available at:
 ➡️ http://localhost:5173/
